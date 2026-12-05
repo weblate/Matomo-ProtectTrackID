@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "สตริงฐานที่ประกอบด้วยตัวอักษรและตัวเลข",
+        "BaseHelp": "ป้อนตัวอักษรพิมพ์ใหญ่และ/หรือพิมพ์เล็กและตัวเลข ไม่อนุญาตให้ใช้สัญลักษณ์ ตัวอย่าง: %1$s",
+        "BaseLabel": "สตริงฐาน",
+        "ErrMsgInvalidBase": "ค่าฐานไม่ถูกต้อง ค่าที่ป้อนคือ %1$s",
+        "ErrMsgInvalidLenght": "ค่าความยาวไม่ถูกต้อง ต้องอยู่ระหว่าง %1$d ถึง %2$d แต่ป้อนค่า %3$d",
+        "ErrMsgInvalidSalt": "ค่าซอลต์ไม่ถูกต้อง ค่าที่ป้อนคือ %1$s",
+        "LengthDescription": "ความยาวสตริงแฮช",
+        "LengthHelp": "ป้อนความยาวระหว่าง %1$d ถึง %2$d ตัวอย่าง: 15",
+        "LengthLabel": "ความยาว",
+        "PluginDescription": "มีตัวเลือกสำหรับปกป้อง idSite โดยใช้ค่าแฮชแทนตัวเลขเริ่มต้น",
+        "ProtectTrackID": "ปกป้อง ID การติดตาม",
+        "SaltDescription": "สตริงซอลต์สำหรับแฮช siteId",
+        "SaltHelp": "ป้อนสตริงสุ่มที่ยาวอย่างน้อย %1$d อักขระ ตัวอย่าง: %2$s",
+        "SaltLabel": "ซอลต์",
+        "SettingsDescription": "การตั้งค่า ProtectTrackID หากคุณเพิ่งเริ่มใช้ปลั๊กอินนี้ ขอแนะนำอย่างยิ่งให้อ่านเอกสารที่ https://github.com/joubertredrat/Matomo-ProtectTrackID ก่อนกำหนดค่า"
+    }
+}
