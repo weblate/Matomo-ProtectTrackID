@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Tähti ja numbreid sisaldav baassõne",
+        "BaseHelp": "Sisesta suur- ja/või väiketähti ning numbreid sisaldav sõne. Sümbolid pole lubatud. Näide: %1$s",
+        "BaseLabel": "Baassõne",
+        "ErrMsgInvalidBase": "Baasi väärtus on vigane, sisestati %1$s.",
+        "ErrMsgInvalidLenght": "Pikkuse väärtus on vigane, oodatud vahemik on %1$d kuni %2$d, sisestati %3$d.",
+        "ErrMsgInvalidSalt": "Soola väärtus on vigane, sisestati %1$s.",
+        "LengthDescription": "Räsisõne pikkus",
+        "LengthHelp": "Sisesta pikkus vahemikus %1$d kuni %2$d. Näide: 15",
+        "LengthLabel": "Pikkus",
+        "PluginDescription": "Võimaldab kaitsta idSite väärtust, kasutades vaikimisi numbrilise väärtuse asemel räsi",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Soolasõne siteId räsimiseks",
+        "SaltHelp": "Sisesta pikk juhuslik sõne, mis sisaldab vähemalt %1$d märki. Näide: %2$s",
+        "SaltLabel": "Sool",
+        "SettingsDescription": "ProtectTrackID seaded. Kui kasutad seda lisatarkvara esimest korda, on ENNE seadistamist VÄGA SOOVITATAV lugeda dokumentatsiooni aadressil https://github.com/joubertredrat/Matomo-ProtectTrackID."
+    }
+}
