@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Alfanumerikus alapkarakterlánc",
+        "BaseHelp": "Adjon meg kis- és/vagy nagybetűket és számokat; szimbólumok nem engedélyezettek. Például: %1$s",
+        "BaseLabel": "Alapkarakterlánc",
+        "ErrMsgInvalidBase": "Érvénytelen alapérték. A megadott érték: %1$s.",
+        "ErrMsgInvalidLenght": "Érvénytelen hossz. A várt érték %1$d és %2$d közötti, a megadott érték: %3$d.",
+        "ErrMsgInvalidSalt": "Érvénytelen sóérték. A megadott érték: %1$s.",
+        "LengthDescription": "A hash-karakterlánc mérete",
+        "LengthHelp": "Adjon meg egy %1$d és %2$d közötti hosszt. Például: 15",
+        "LengthLabel": "Hossz",
+        "PluginDescription": "Lehetővé teszi az idSite védelmét az alapértelmezett numerikus érték helyett hash használatával.",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Sózó karakterlánc a siteId hash-eléséhez",
+        "SaltHelp": "Adjon meg egy hosszú, véletlenszerű karakterláncot, legalább %1$d karakterrel. Például: %2$s",
+        "SaltLabel": "Sóérték",
+        "SettingsDescription": "A ProtectTrackID beállításai. Ha most használja először ezt a bővítményt, a beállítás előtt ERŐSEN AJÁNLOTT elolvasnia a dokumentációt: https://github.com/joubertredrat/Matomo-ProtectTrackID"
+    }
+}
