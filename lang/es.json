@@ -10,7 +10,7 @@
         "LengthHelp": "Introduzca una longitud entre %1$d y %2$d. Ejemplo: 15",
         "LengthLabel": "Longitud",
         "PluginDescription": "Suministra una opción para proteger idSite usando un hash en lugar del identificador numérico por defecto",
-        "ProtectTrackID": "Protect Track ID",
+        "ProtectTrackID": "Id de pista de protección",
         "SaltDescription": "Cadena salt para el hash del siteId",
         "SaltHelp": "Introduzca una cadena aleatoria larga de al menos %1$d caracteres. Ejemplo: %2$s",
         "SaltLabel": "Salt",
