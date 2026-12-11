@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Bazinė raidinių ir skaitinių simbolių eilutė",
+        "BaseHelp": "Įveskite didžiąsias ir (arba) mažąsias raides bei skaitmenis. Kiti simboliai neleidžiami. Pavyzdys: %1$s",
+        "BaseLabel": "Bazinė simbolių eilutė",
+        "ErrMsgInvalidBase": "Netinkama bazinės eilutės reikšmė, įvesta %1$s.",
+        "ErrMsgInvalidLenght": "Netinkama ilgio reikšmė: tikėtasi nuo %1$d iki %2$d, įvesta %3$d.",
+        "ErrMsgInvalidSalt": "Netinkama druskos reikšmė, įvesta %1$s.",
+        "LengthDescription": "Maišos eilutės ilgis",
+        "LengthHelp": "Įveskite ilgį nuo %1$d iki %2$d. Pavyzdys: 15",
+        "LengthLabel": "Ilgis",
+        "PluginDescription": "Leidžia apsaugoti idSite naudojant maišos reikšmę vietoj numatytojo skaitinio identifikatoriaus",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Druskos eilutė siteId maišos reikšmei sukurti",
+        "SaltHelp": "Įveskite ilgą atsitiktinę eilutę (mažiausias simbolių skaičius: %1$d). Pavyzdys: %2$s",
+        "SaltLabel": "Druska",
+        "SettingsDescription": "ProtectTrackID nustatymai. Jei šį įskiepį naudojate pirmą kartą, prieš jį konfigūruojant PRIMYGTINAI REKOMENDUOJAMA perskaityti dokumentaciją adresu https://github.com/joubertredrat/Matomo-ProtectTrackID."
+    }
+}
