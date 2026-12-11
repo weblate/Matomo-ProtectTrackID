@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "String bażi alfanumerika",
+        "BaseHelp": "Daħħal string alfanumerika b'ittri kbar u/jew żgħar; is-simboli mhumiex permessi. Eżempju: %1$s",
+        "BaseLabel": "String bażi",
+        "ErrMsgInvalidBase": "Valur invalidu għall-bażi, ġie mdaħħal %1$s.",
+        "ErrMsgInvalidLenght": "Valur invalidu għat-tul: mistenni bejn %1$d u %2$d, ġie mdaħħal %3$d.",
+        "ErrMsgInvalidSalt": "Valur invalidu għas-salt, ġie mdaħħal %1$s.",
+        "LengthDescription": "Tul tal-string tal-hash",
+        "LengthHelp": "Daħħal tul bejn %1$d u %2$d. Eżempju: 15",
+        "LengthLabel": "Tul",
+        "PluginDescription": "Jipprovdi għażla biex tipproteġi l-idSite b'hash minflok in-numru default.",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "String tas-salt għall-hash tal-siteId",
+        "SaltHelp": "Daħħal string każwali twila ta' mill-inqas %1$d karattru. Eżempju: %2$s",
+        "SaltLabel": "Salt",
+        "SettingsDescription": "Issettjar għal ProtectTrackID. Jekk għadek ġdid f'dan il-plugin, huwa rakkomandat ħafna li taqra d-dokumentazzjoni fuq https://github.com/joubertredrat/Matomo-ProtectTrackID qabel ma tikkonfigura l-plugin."
+    }
+}
