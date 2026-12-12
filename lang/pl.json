@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Alfanumeryczny bazowy ciąg znaków",
+        "BaseHelp": "Wprowadź znaki alfanumeryczne, używając wielkich lub małych liter. Symbole są niedozwolone. Przykład: %1$s",
+        "BaseLabel": "Bazowy ciąg znaków",
+        "ErrMsgInvalidBase": "Nieprawidłowa wartość bazowego ciągu znaków. Wprowadzono %1$s.",
+        "ErrMsgInvalidLenght": "Nieprawidłowa długość. Oczekiwano wartości od %1$d do %2$d, wprowadzono %3$d.",
+        "ErrMsgInvalidSalt": "Nieprawidłowa wartość soli. Wprowadzono %1$s.",
+        "LengthDescription": "Długość ciągu znaków hasha",
+        "LengthHelp": "Wprowadź długość od %1$d do %2$d. Przykład: 15",
+        "LengthLabel": "Długość",
+        "PluginDescription": "Umożliwia ochronę idSite przez użycie hasha zamiast domyślnej wartości liczbowej",
+        "ProtectTrackID": "Ochrona identyfikatora śledzenia",
+        "SaltDescription": "Ciąg znaków soli używany do tworzenia hasha siteId",
+        "SaltHelp": "Wprowadź długi losowy ciąg znaków. Minimalna liczba znaków: %1$d. Przykład: %2$s",
+        "SaltLabel": "Sól",
+        "SettingsDescription": "Ustawienia ProtectTrackID. Jeśli dopiero zaczynasz korzystać z tej wtyczki, ZDECYDOWANIE ZALECAMY przeczytanie dokumentacji na https://github.com/joubertredrat/Matomo-ProtectTrackID przed konfiguracją."
+    }
+}
