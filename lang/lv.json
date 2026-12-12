@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Burtciparu bāzes virkne",
+        "BaseHelp": "Ievadiet lielos un/vai mazos burtus un ciparus; simboli nav atļauti. Piemērs: %1$s",
+        "BaseLabel": "Bāzes virkne",
+        "ErrMsgInvalidBase": "Nederīga bāzes vērtība; ievadīts %1$s.",
+        "ErrMsgInvalidLenght": "Nederīga garuma vērtība; gaidīts no %1$d līdz %2$d, ievadīts %3$d.",
+        "ErrMsgInvalidSalt": "Nederīga sāls vērtība; ievadīts %1$s.",
+        "LengthDescription": "Jaucējvērtības virknes garums",
+        "LengthHelp": "Ievadiet garumu no %1$d līdz %2$d. Piemērs: 15",
+        "LengthLabel": "Garums",
+        "PluginDescription": "Nodrošina iespēju aizsargāt idSite, izmantojot jaucējvērtību noklusējuma skaitļa vietā",
+        "ProtectTrackID": "Aizsargāt uzskaites ID",
+        "SaltDescription": "Sāls virkne siteId jaukšanai",
+        "SaltHelp": "Ievadiet garu nejaušu virkni ar vismaz %1$d rakstzīmēm. Piemērs: %2$s",
+        "SaltLabel": "Sāls",
+        "SettingsDescription": "ProtectTrackID iestatījumi. Ja šo spraudni izmantojat pirmoreiz, PIRMS konfigurēšanas STINGRI IETEICAMS izlasīt dokumentāciju vietnē https://github.com/joubertredrat/Matomo-ProtectTrackID."
+    }
+}
