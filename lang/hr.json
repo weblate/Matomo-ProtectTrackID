@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Alfanumerički osnovni niz znakova",
+        "BaseHelp": "Unesite alfanumerički niz s velikim i/ili malim slovima. Simboli nisu dopušteni. Primjer: %1$s",
+        "BaseLabel": "Osnovni niz znakova",
+        "ErrMsgInvalidBase": "Nevaljana vrijednost osnovnog niza; uneseno je %1$s.",
+        "ErrMsgInvalidLenght": "Nevaljana duljina; očekuje se vrijednost između %1$d i %2$d, a uneseno je %3$d.",
+        "ErrMsgInvalidSalt": "Nevaljana vrijednost soli; uneseno je %1$s.",
+        "LengthDescription": "Duljina hash niza",
+        "LengthHelp": "Unesite duljinu između %1$d i %2$d. Primjer: 15",
+        "LengthLabel": "Duljina",
+        "PluginDescription": "Omogućuje zaštitu parametra idSite upotrebom hash vrijednosti umjesto zadanog broja",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Niz znakova koji služi kao sol za hash vrijednost siteId",
+        "SaltHelp": "Unesite dugačak nasumični niz s najmanje %1$d znakova. Primjer: %2$s",
+        "SaltLabel": "Sol",
+        "SettingsDescription": "Postavke dodatka ProtectTrackID. Ako prvi put upotrebljavate ovaj dodatak, IZRIČITO SE PREPORUČUJE da pročitate dokumentaciju na https://github.com/joubertredrat/Matomo-ProtectTrackID prije konfiguriranja."
+    }
+}
