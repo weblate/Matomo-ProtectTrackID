@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Aakkosnumeerinen perusmerkkijono",
+        "BaseHelp": "Anna aakkosnumeerinen merkkijono isoilla ja/tai pienillä kirjaimilla, symbolit eivät ole sallittuja. Esimerkki: %1$s",
+        "BaseLabel": "Perusmerkkijono",
+        "ErrMsgInvalidBase": "Virheellinen perusmerkkijonon arvo, annettiin %1$s.",
+        "ErrMsgInvalidLenght": "Virheellinen pituuden arvo, odotettiin arvoa väliltä %1$d–%2$d, annettiin %3$d.",
+        "ErrMsgInvalidSalt": "Virheellinen suolan arvo, annettiin %1$s.",
+        "LengthDescription": "Tiivistemerkkijonon pituus",
+        "LengthHelp": "Anna pituus väliltä %1$d–%2$d. Esimerkki: 15",
+        "LengthLabel": "Pituus",
+        "PluginDescription": "Tarjoaa mahdollisuuden suojata idSite käyttämällä tiivistettä oletusarvoisen numeerisen tunnisteen sijaan",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Suolamerkkijono siteId:n tiivistettä varten",
+        "SaltHelp": "Anna pitkä satunnainen merkkijono, jossa on vähintään %1$d merkkiä. Esimerkki: %2$s",
+        "SaltLabel": "Suola",
+        "SettingsDescription": "ProtectTrackID-asetukset. Jos käytät tätä lisäosaa ensimmäistä kertaa, on ERITTÄIN SUOSITELTAVAA lukea dokumentaatio osoitteessa https://github.com/joubertredrat/Matomo-ProtectTrackID ennen määrittämistä."
+    }
+}
