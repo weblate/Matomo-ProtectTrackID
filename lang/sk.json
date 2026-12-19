@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Alfanumerický základný reťazec",
+        "BaseHelp": "Zadajte alfanumerický reťazec s veľkými alebo malými písmenami. Symboly nie sú povolené. Príklad: %1$s",
+        "BaseLabel": "Základný reťazec",
+        "ErrMsgInvalidBase": "Neplatná hodnota základného reťazca: %1$s.",
+        "ErrMsgInvalidLenght": "Neplatná dĺžka. Očakáva sa hodnota od %1$d do %2$d, zadaná hodnota je %3$d.",
+        "ErrMsgInvalidSalt": "Neplatná hodnota soli: %1$s.",
+        "LengthDescription": "Dĺžka reťazca hashu",
+        "LengthHelp": "Zadajte dĺžku od %1$d do %2$d. Príklad: 15",
+        "LengthLabel": "Dĺžka",
+        "PluginDescription": "Umožňuje chrániť idSite použitím hashu namiesto predvoleného číselného identifikátora.",
+        "ProtectTrackID": "Ochrana ID sledovania",
+        "SaltDescription": "Reťazec soli na hashovanie siteId",
+        "SaltHelp": "Zadajte dlhý náhodný reťazec s minimálnym počtom znakov %1$d. Príklad: %2$s",
+        "SaltLabel": "Soľ",
+        "SettingsDescription": "Nastavenia pluginu ProtectTrackID. Ak tento plugin používate prvýkrát, dôrazne odporúčame, aby ste si pred konfiguráciou prečítali dokumentáciu na https://github.com/joubertredrat/Matomo-ProtectTrackID."
+    }
+}
