@@ -11,7 +11,9 @@
         "LengthLabel": "Gjatësi",
         "PluginDescription": "Furnizon një mundësi për mbrojtje idSite-i duke përdorur hash, në vend se vlerë parazgjedhje numerike",
         "ProtectTrackID": "Mbro Track ID",
+        "SaltDescription": "Varg “salt” për hash të siteId-së",
         "SaltHelp": "Jepni një varg të madh kuturu, me minimumi %1$d shenja. Shembull: %2$s",
+        "SaltLabel": "Salt",
         "SettingsDescription": "Rregullime për ProtectTrackID. Nëse e keni për herë të parë me këtë shtojcë, ËSHTË SHUMË FORT E REKOMANDUAR të lexoni dokumentimin te https://github.com/joubertredrat/Matomo-ProtectTrackID, para se ta formësoni."
     }
 }
