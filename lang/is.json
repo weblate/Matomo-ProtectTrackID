@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Grunnstrengur úr bókstöfum og tölustöfum",
+        "BaseHelp": "Sláðu inn bókstafi og tölustafi, hástafi og/eða lágstafi; tákn eru ekki leyfð. Dæmi: %1$s",
+        "BaseLabel": "Grunnstrengur",
+        "ErrMsgInvalidBase": "Ógilt gildi fyrir grunn, slegið var inn %1$s.",
+        "ErrMsgInvalidLenght": "Ógilt gildi fyrir lengd, búist var við gildi á milli %1$d og %2$d, slegið var inn %3$d.",
+        "ErrMsgInvalidSalt": "Ógilt gildi fyrir saltgildi, slegið var inn %1$s.",
+        "LengthDescription": "Stærð tætistrengs",
+        "LengthHelp": "Sláðu inn lengd á milli %1$d og %2$d. Dæmi: 15",
+        "LengthLabel": "Lengd",
+        "PluginDescription": "Býður upp á að vernda idSite með tætigildi í stað sjálfgefna tölugildisins",
+        "ProtectTrackID": "Vernda rakningarauðkenni",
+        "SaltDescription": "Saltstrengur fyrir tætingu siteId",
+        "SaltHelp": "Sláðu inn langan slembistreng með að minnsta kosti %1$d stöfum. Dæmi: %2$s",
+        "SaltLabel": "Saltgildi",
+        "SettingsDescription": "Stillingar fyrir ProtectTrackID. Ef þú hefur ekki notað þessa íbót áður er EINDREGIÐ MÆLT MEÐ því að þú lesir skjölunina á https://github.com/joubertredrat/Matomo-ProtectTrackID áður en þú stillir hana."
+    }
+}
