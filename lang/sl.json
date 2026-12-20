@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Alfanumerični osnovni niz",
+        "BaseHelp": "Vnesite velike in/ali male črke ter številke. Simboli niso dovoljeni. Primer: %1$s",
+        "BaseLabel": "Osnovni niz",
+        "ErrMsgInvalidBase": "Neveljavna vrednost osnove. Vneseno: %1$s.",
+        "ErrMsgInvalidLenght": "Neveljavna dolžina. Pričakovano med %1$d in %2$d, vneseno %3$d.",
+        "ErrMsgInvalidSalt": "Neveljavna vrednost soli. Vneseno: %1$s.",
+        "LengthDescription": "Dolžina zgoščenega niza",
+        "LengthHelp": "Vnesite dolžino med %1$d in %2$d. Primer: 15",
+        "LengthLabel": "Dolžina",
+        "PluginDescription": "Omogoča zaščito idSite z uporabo zgoščene vrednosti namesto privzete številčne vrednosti",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Niz soli za zgoščevanje siteId",
+        "SaltHelp": "Vnesite dolg naključni niz. Najmanjše število znakov: %1$d. Primer: %2$s",
+        "SaltLabel": "Sol",
+        "SettingsDescription": "Nastavitve za ProtectTrackID. Če ta vtičnik uporabljate prvič, MOČNO PRIPOROČAMO, da pred nastavljanjem preberete dokumentacijo na https://github.com/joubertredrat/Matomo-ProtectTrackID"
+    }
+}
