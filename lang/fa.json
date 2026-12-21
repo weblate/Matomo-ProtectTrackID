@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "رشتهٔ پایهٔ حرفی‌عددی",
+        "BaseHelp": "حروف بزرگ یا کوچک و رقم وارد کنید؛ نمادها مجاز نیستند. مثال: %1$s",
+        "BaseLabel": "رشتهٔ پایه",
+        "ErrMsgInvalidBase": "مقدار پایه نامعتبر است؛ %1$s وارد شده است.",
+        "ErrMsgInvalidLenght": "مقدار طول نامعتبر است؛ باید بین %1$d و %2$d باشد، اما %3$d وارد شده است.",
+        "ErrMsgInvalidSalt": "مقدار نمک نامعتبر است؛ %1$s وارد شده است.",
+        "LengthDescription": "اندازهٔ رشتهٔ هش",
+        "LengthHelp": "طولی بین %1$d و %2$d وارد کنید. مثال: 15",
+        "LengthLabel": "طول",
+        "PluginDescription": "گزینه‌ای برای محافظت از idSite با استفاده از هش به‌جای مقدار عددی پیش‌فرض ارائه می‌دهد",
+        "ProtectTrackID": "محافظت از شناسهٔ ردیابی",
+        "SaltDescription": "رشتهٔ نمک برای هش کردن siteId",
+        "SaltHelp": "رشتهٔ تصادفی بلندی با دست‌کم %1$d نویسه وارد کنید. مثال: %2$s",
+        "SaltLabel": "نمک",
+        "SettingsDescription": "تنظیمات ProtectTrackID. اگر با این افزونه آشنا نیستید، اکیداً توصیه می‌شود پیش از پیکربندی، مستندات https://github.com/joubertredrat/Matomo-ProtectTrackID را بخوانید."
+    }
+}
