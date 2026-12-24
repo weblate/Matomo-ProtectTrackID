@@ -1,1 +1,19 @@
-{}
+{
+    "ProtectTrackID": {
+        "BaseDescription": "Cadea base alfanumérica",
+        "BaseHelp": "Introduza letras maiúsculas e/ou minúsculas e números; non se permiten símbolos. Exemplo: %1$s",
+        "BaseLabel": "Cadea base",
+        "ErrMsgInvalidBase": "O valor da base non é válido; introduciuse %1$s.",
+        "ErrMsgInvalidLenght": "O valor da lonxitude non é válido; agardábase entre %1$d e %2$d e introduciuse %3$d.",
+        "ErrMsgInvalidSalt": "O valor do sal (salt) non é válido; introduciuse %1$s.",
+        "LengthDescription": "Tamaño da cadea hash",
+        "LengthHelp": "Introduza unha lonxitude entre %1$d e %2$d. Exemplo: 15",
+        "LengthLabel": "Lonxitude",
+        "PluginDescription": "Ofrece unha opción para protexer o idSite usando un hash en lugar do número predeterminado",
+        "ProtectTrackID": "Protect Track ID",
+        "SaltDescription": "Cadea de sal (salt) para o hash do siteId",
+        "SaltHelp": "Introduza unha cadea aleatoria longa de %1$d caracteres como mínimo. Exemplo: %2$s",
+        "SaltLabel": "Sal (salt)",
+        "SettingsDescription": "Configuración de ProtectTrackID. Se non coñece este complemento, RECOMÉNDASE ENCARECIDAMENTE que lea a documentación en https://github.com/joubertredrat/Matomo-ProtectTrackID antes de configuralo."
+    }
+}
